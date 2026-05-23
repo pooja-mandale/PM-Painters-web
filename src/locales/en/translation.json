@@ -1,0 +1,296 @@
+{
+  "hero": {
+    "welcome": "Welcome to PM Painter Services",
+    "title": "We'll Paint Your Dreams Into Reality",
+    "description": "From spray painting to texture, wall putty, POP, digital painting, polish, and wooden flooring – we provide all types of professional painting and finishing services with premium quality and expert craftsmanship. Transform your home, office, or temple with vibrant colors and elegant designs.",
+    "exploreButton": "Explore Now"
+  },
+
+  "services": {
+    "title": "My Services",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque expedita nesciunt.",
+    "items": {
+      "restaurants": {
+        "title": "Professional Process",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "homeowners": {
+        "title": "Paint The Right Way",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "commercial": {
+        "title": "Commercial Properties",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "paintRight": {
+        "title": "Shopping Centers",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "professional": {
+        "title": "Homeowners Associations",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "shopping": {
+        "title": "Shopping Centers",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      }
+    }
+  },
+
+  "projects": {
+    "title": "Our Selected Projects",
+    "description": "Discover our latest painting projects, from villas to apartments, each showcasing premium finishes and elegant designs.",
+    "viewProject": "View Project",
+    "notFound": "Project not found.",
+    "back": "Back",
+    "contactUs": "Contact Us",
+    "items": {
+      "outsidePainting": "Painting Outside In House",
+      "homePainting": "Home Painting",
+      "penthousePainting": "Penthouse Painting",
+      "luxuryVilla": "Luxury Villa Painting",
+      "interiorDesign": "Interior Design Paint",
+      "modernApartment": "Modern Apartment Paint"
+    },
+    "descriptions": {
+      "outsidePaintingDesc": "High-quality exterior house painting with durable finishing.",
+      "homePaintingDesc": "Transform your home interiors with vibrant color palettes.",
+      "penthousePaintingDesc": "Premium painting solutions for penthouses and luxury flats.",
+      "luxuryVillaDesc": "Stylish villa painting with elegant finishing and detailing.",
+      "interiorDesignDesc": "Creative interior painting and design to match your lifestyle.",
+      "modernApartmentDesc": "Modern apartment painting with smooth textures & finishes."
+    }
+  },
+
+  "reasonToChoose": {
+    "title": "Reasons to Choose Us",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "features": {
+      "topRated": {
+        "title": "Top-Rated Company",
+        "description": "We hold a successful track record of satisfying our customers."
+      },
+      "superiorQuality": {
+        "title": "Superior Quality",
+        "description": "We use excellent quality tools and equipment for best results."
+      }
+    }
+  },
+
+  "nav": {
+    "logo": {
+      "part1": "PM",
+      "part2": "Painters"
+    },
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "callNow": "Call Now"
+  },
+
+  "about": {
+    "title": "About Us",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque expedita nesciunt.",
+    "quote": "Our mission is simple — to provide top-quality home and professional services with trust, transparency, and convenience at the core.",
+    "readMore": "Read More",
+    "developedBy": "Developed and designed by Pooja Mandale",
+    "stats": {
+      "happyCustomers": "500+ Happy Customers",
+      "awardWinner": "10+ Industry Awards",
+      "teamMember": "25+ Verified Professionals",
+      "yearsExperience": "15+ Years of Experience"
+    }
+  },
+
+  "recentNews": {
+    "title": "Recent News",
+    "description1": "PM Painter Services – Trusted and excellent painting solutions.",
+    "description2": "From spray painting to decorative finishes, all services under one roof.",
+    "author": "PM Painters",
+    "date": "Today",
+    "readMore": "Read More",
+    "items": {
+      "0": {
+        "title": "Tips for Painting Your Interior Walls",
+        "content": "When painting interior walls, it is important to choose the right paint, apply putty, and primer. PM Painter Services ensures long-lasting and attractive finishes."
+      },
+      "1": {
+        "title": "Mistakes to Avoid for Painting",
+        "content": "Avoid painting on dusty or damp surfaces. Do not use low-quality paints. PM Painter Services avoids these mistakes and delivers quality work."
+      },
+      "2": {
+        "title": "Paint Roller Nap",
+        "content": "Selecting the right roller nap ensures smooth and even application. Experts at PM Painter Services use the best tools for perfect finishing."
+      },
+      "3": {
+        "title": "Our Services at a Glance",
+        "content": "Spray Painting, Texture, Royal Paint, Lamination, Wood Flooring, Digital Painting, Deco Polish, Wall Putty, Bond Putty, Artificial Grass, Epoxy, POP & False Ceiling – all painting services under one roof."
+      },
+      "4": {
+        "title": "Trusted by Hundreds of Clients",
+        "content": "Hundreds of satisfied clients trust PM Painter Services. High quality and on-time work are our specialties."
+      }
+    }
+  },
+
+  "enquiry": {
+    "easyFindUsTitle": "Easily Find Us",
+    "easyFindUsDescription": "Get in touch with PM Painters for painting and finishing services.",
+    "addressLabel": "Address",
+    "addressLine": "Pimpalgaon Baswant, Nashik, Maharashtra 422209",
+    "phoneLabel": "Phone",
+    "phoneValue": "+91 7823862225",
+    "emailLabel": "Email",
+    "emailValue": "jkpaintersservices@gmail.com",
+    "enquiryNow": "Enquiry Now",
+    "formFirstName": "First Name",
+    "formLastName": "Last Name",
+    "formEmail": "Email Address",
+    "formAddress": "Address",
+    "formCity": "City",
+    "formPhone": "Phone Number",
+    "formEnquiry": "Your Enquiry",
+    "submitButton": "Submit"
+  },
+
+  "footer": {
+    "newsletterTitle": "Newsletter Sign Up",
+    "newsletterSubtitle": "Lorem ipsum dolor sit amet.",
+    "companyName": "PM Painter Services",
+    "companyDescription": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "address": "Pimpalgaon Baswant, Nashik, Maharashtra - 422209",
+    "phone": "+91 7823862225",
+    "email": "jkpaintersservices@gmail.com",
+    "ourService": "Our Service",
+    "latestPost": "Latest Post",
+    "otherLinks": "Other Links",
+    "callNow": "Call Now",
+    "copyright": "Copyright © 2024 PM Painter Services, Developed and designed by Pooja Mandale",
+    "copyright_base": "Copyright © 2024 PM Painter Services. All Rights Reserved.",
+    "developed_label": "Developed & Designed by"
+  },
+
+  "howWeWork": {
+    "title": "How We Work",
+    "description": "We follow a clear step-by-step process to make painting stress-free. From consultation to final touch-ups, we ensure every detail is handled with care.",
+    "exploreButton": "Explore Now",
+    "steps": [
+      {
+        "title": "Book in 60 seconds",
+        "description": "Save time by using our quick and easy booking system—no long forms or waiting. In just a minute, you can schedule your painting service hassle-free."
+      },
+      {
+        "title": "Get 5 star cleaner",
+        "description": "Hire trusted professionals with top ratings for outstanding results. Our 5-star cleaners ensure your space looks spotless and feels fresh every time."
+      },
+      {
+        "title": "Manage online",
+        "description": "Easily schedule, track, and manage your painting projects from anywhere. Stay organized with seamless online tools designed for convenience."
+      },
+      {
+        "title": "Enjoy Premium Service",
+        "description": "Experience top-quality painting with unmatched attention to detail. Our premium service ensures long-lasting results and complete satisfaction."
+      },
+      {
+        "title": "Save Time",
+        "description": "Let our professional painters handle everything efficiently. We work fast without compromising on quality, saving you valuable time."
+      },
+      {
+        "title": "Trusted Professionals",
+        "description": "Our skilled painters are fully trained and experienced. You can trust us to deliver reliable service with the highest standards."
+      }
+    ]
+  },
+
+  "faqTitle": "Frequently Asked Questions",
+  "services2Title": "Services",
+  "breadcrumb": {
+    "home": "Home",
+    "services": "Services",
+    "faqs": "FAQs"
+  },
+  "faqs": [
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer a wide range of painting services including interior painting, exterior painting, wood polishing, lamination, wall texture, POP, digital painting, and waterproofing."
+    },
+    {
+      "question": "How do I get a quote?",
+      "answer": "You can get a free estimate by filling out the enquiry form on our contact page or by calling us directly at +91 9850653301."
+    },
+    {
+      "question": "Do you offer warranty on your work?",
+      "answer": "Yes, we provide warranty on our premium paint services. The duration depends on the type of paint and finish selected."
+    },
+    {
+      "question": "How long does a standard house painting take?",
+      "answer": "Usually, a standard 2BHK or 3BHK flat takes about 4 to 7 days, depending on the scope of work (putty, primers, or number of coats)."
+    }
+  ],
+
+  "contact": {
+    "header": {
+      "title": "Contact Us"
+    },
+    "info": {
+      "title": "Get in Touch",
+      "description": "We'd love to hear from you. Send us a message or call us directly.",
+      "address1_label": "Main Office",
+      "address2_label": "Branch Office",
+      "email_label": "Email Address",
+      "phone_label": "Phone Number"
+    },
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "address": "Address",
+      "location": "City/Location",
+      "phone": "Phone Number",
+      "message": "Your Message",
+      "submit": "Send Message"
+    }
+  },
+
+  "blog": {
+    "header": {
+      "title": "Our Blog"
+    },
+    "posts": {
+      "common": {
+        "uncategorized": "Uncategorized",
+        "by": "By",
+        "on": "On",
+        "continueReading": "Continue Reading"
+      },
+      "post1": {
+        "title": "Tips for Painting Your Interior Walls",
+        "excerpt": "When painting interior walls, it is important to choose the right paint, apply putty, and primer. Here are some of our best tips for achieving a professional finish."
+      },
+      "post2": {
+        "title": "Mistakes to Avoid for Painting",
+        "excerpt": "Avoid painting on dusty or damp surfaces. Do not use low-quality paints. Read this post to learn about the common mistakes to avoid during your painting project."
+      },
+      "post3": {
+        "title": "Paint Roller Nap",
+        "excerpt": "Selecting the right roller nap ensures smooth and even application. Experts at PM Painter Services use the best tools for perfect finishing."
+      }
+    },
+    "sidebar": {
+      "search": {
+        "title": "Search",
+        "placeholder": "Search posts...",
+        "button": "Go"
+      },
+      "recentPosts": {
+        "title": "Recent Posts"
+      },
+      "recentComments": {
+        "title": "Recent Comments",
+        "none": "No comments yet."
+      }
+    }
+  }
+}

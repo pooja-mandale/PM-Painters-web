@@ -1,0 +1,296 @@
+{
+  "hero": {
+    "welcome": "PM Painter Services में आपका स्वागत है",
+    "title": "हम आपके सपनों को हकीकत में रंग देंगे",
+    "description": "स्प्रे पेंटिंग से लेकर टेक्सचर, वॉल पुट्टी, POP, डिजिटल पेंटिंग, पॉलिश और लकड़ी का फ्लोरिंग – हम सभी प्रकार की पेशेवर पेंटिंग और फिनिशिंग सेवाएं प्रदान करते हैं। अपने घर, कार्यालय या मंदिर को जीवंत रंग और सुरुचिपूर्ण डिज़ाइनों से सजाएं।",
+    "exploreButton": "अब एक्सप्लोर करें"
+  },
+
+  "services": {
+    "title": "हमारी सेवाएं",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque expedita nesciunt.",
+    "items": {
+      "restaurants": {
+        "title": "पेशेवर प्रक्रिया",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "homeowners": {
+        "title": "सही तरीके से पेंट करें",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "commercial": {
+        "title": "व्यावसायिक संपत्तियां",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "paintRight": {
+        "title": "शॉपिंग सेंटर",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "professional": {
+        "title": "होमओनर्स एसोसिएशन",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      },
+      "shopping": {
+        "title": "शॉपिंग सेंटर",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque."
+      }
+    }
+  },
+
+  "projects": {
+    "title": "हमारे चयनित प्रोजेक्ट",
+    "description": "हमारे नवीनतम पेंटिंग प्रोजेक्ट खोजें, विला से अपार्टमेंट तक, प्रत्येक में प्रीमियम फिनिश और सुंदर डिज़ाइन दिखाए गए हैं।",
+    "viewProject": "प्रोजेक्ट देखें",
+    "notFound": "प्रोजेक्ट नहीं मिला।",
+    "back": "पीछे",
+    "contactUs": "संपर्क करें",
+    "items": {
+      "outsidePainting": "घर के बाहर पेंटिंग",
+      "homePainting": "होम पेंटिंग",
+      "penthousePainting": "पेंटहाउस पेंटिंग",
+      "luxuryVilla": "लक्ज़री विला पेंटिंग",
+      "interiorDesign": "इंटीरियर डिज़ाइन पेंट",
+      "modernApartment": "मॉडर्न अपार्टमेंट पेंट"
+    },
+    "descriptions": {
+      "outsidePaintingDesc": "उच्च गुणवत्ता वाले बाहरी घर की पेंटिंग के साथ टिकाऊ फिनिश।",
+      "homePaintingDesc": "सजीव रंग पैलेट के साथ घर के अंदरूनी हिस्सों को बदलें।",
+      "penthousePaintingDesc": "पेंटहाउस और लक्ज़री फ्लैट्स के लिए प्रीमियम पेंटिंग समाधान।",
+      "luxuryVillaDesc": "स्टाइलिश विला पेंटिंग के साथ सुंदर फिनिशिंग और विवरण।",
+      "interiorDesignDesc": "आपकी जीवन शैली के अनुरूप क्रिएटिव इंटीरियर पेंटिंग और डिज़ाइन।",
+      "modernApartmentDesc": "स्मूद टेक्सचर और फिनिश के साथ मॉडर्न अपार्टमेंट पेंटिंग।"
+    }
+  },
+
+  "reasonToChoose": {
+    "title": "हमें चुनने के कारण",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "features": {
+      "topRated": {
+        "title": "शीर्ष रेटेड कंपनी",
+        "description": "हमारे पास अपने ग्राहकों को संतुष्ट करने का सफल ट्रैक रिकॉर्ड है।"
+      },
+      "superiorQuality": {
+        "title": "उत्तम गुणवत्ता",
+        "description": "सर्वोत्तम परिणामों के लिए हम उत्कृष्ट गुणवत्ता के उपकरण और सामग्री का उपयोग करते हैं।"
+      }
+    }
+  },
+
+  "nav": {
+    "logo": {
+      "part1": "PM",
+      "part2": "Painters"
+    },
+    "home": "होम",
+    "services": "सेवाएं",
+    "blog": "ब्लॉग",
+    "faq": "सामान्य प्रश्न",
+    "contact": "संपर्क करें",
+    "callNow": "अभी कॉल करें"
+  },
+
+  "about": {
+    "title": "हमारे बारे में",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error, possimus! Sequi dolorum nostrum cumque expedita nesciunt.",
+    "quote": "हमारा मिशन सरल है — भरोसा, पारदर्शिता और सुविधा के साथ उच्च गुणवत्ता वाली घरेलू और पेशेवर सेवाएं प्रदान करना।",
+    "readMore": "और पढ़ें",
+    "developedBy": "पूजा मंडाले द्वारा विकसित और डिज़ाइन किया गया",
+    "stats": {
+      "happyCustomers": "500+ खुश ग्राहक",
+      "awardWinner": "10+ उद्योग पुरस्कार",
+      "teamMember": "25+ प्रमाणित पेशेवर",
+      "yearsExperience": "15+ वर्षों का अनुभव"
+    }
+  },
+
+  "recentNews": {
+    "title": "हाल की खबरें",
+    "description1": "PM Painter Services – भरोसेमंद और उत्कृष्ट पेंटिंग समाधान।",
+    "description2": "स्प्रे पेंटिंग से लेकर सजावटी फिनिश तक, सभी सेवाएं एक ही छत के नीचे।",
+    "author": "PM Painters",
+    "date": "आज",
+    "readMore": "और पढ़ें",
+    "items": {
+      "0": {
+        "title": "अपने इंटीरियर वॉल्स पेंटिंग के लिए टिप्स",
+        "content": "इंटीरियर वॉल्स पेंट करते समय सही पेंट का चयन करना, पुट्टी और प्राइमर लगाना महत्वपूर्ण है। PM Painter Services लंबी उम्र और आकर्षक फिनिश सुनिश्चित करता है।"
+      },
+      "1": {
+        "title": "पेंटिंग में बचने योग्य गलतियां",
+        "content": "धूल या नमी वाली सतहों पर पेंटिंग करने से बचें। कम गुणवत्ता वाले पेंट का उपयोग न करें। PM Painter Services इन गलतियों से बचता है और गुणवत्तापूर्ण काम करता है।"
+      },
+      "2": {
+        "title": "पेंट रोलर नैप",
+        "content": "सही रोलर नैप का चयन चिकनी और समान पेंटिंग सुनिश्चित करता है। PM Painter Services के विशेषज्ञ सर्वोत्तम उपकरण का उपयोग करते हैं।"
+      },
+      "3": {
+        "title": "हमारी सेवाओं का संक्षिप्त अवलोकन",
+        "content": "स्प्रे पेंटिंग, टेक्सचर, रॉयल पेंट, लेमिनेशन, वुड फ्लोरिंग, डिजिटल पेंटिंग, डेको पॉलिश, वॉल पुट्टी, बॉन्ड पुट्टी, आर्टिफिशियल ग्रास, एपॉक्सी, POP & फॉल्स सीलिंग – सभी पेंटिंग सेवाएं एक ही छत के नीचे।"
+      },
+      "4": {
+        "title": "सैकड़ों ग्राहकों द्वारा भरोसा किया गया",
+        "content": "सैकड़ों संतुष्ट ग्राहक PM Painter Services पर भरोसा करते हैं। उच्च गुणवत्ता और समय पर काम हमारी विशेषताएँ हैं।"
+      }
+    }
+  },
+
+  "enquiry": {
+    "easyFindUsTitle": "हमें आसानी से खोजें",
+    "easyFindUsDescription": "पेंटिंग और फिनिशिंग सेवाओं के लिए PM Painters से संपर्क करें।",
+    "addressLabel": "पता",
+    "addressLine": "पिंपलगांव बसवंत, नासिक, महाराष्ट्र 422209",
+    "phoneLabel": "फ़ोन",
+    "phoneValue": "+91 7823862225",
+    "emailLabel": "ईमेल",
+    "emailValue": "jkpaintersservices@gmail.com",
+    "enquiryNow": "अभी पूछताछ करें",
+    "formFirstName": "पहला नाम",
+    "formLastName": "अंतिम नाम",
+    "formEmail": "ईमेल पता",
+    "formAddress": "पता",
+    "formCity": "शहर",
+    "formPhone": "फ़ोन नंबर",
+    "formEnquiry": "आपकी पूछताछ",
+    "submitButton": "सबमिट करें"
+  },
+
+  "footer": {
+    "newsletterTitle": "न्यूज़लेटर साइन अप",
+    "newsletterSubtitle": "Lorem ipsum dolor sit amet.",
+    "companyName": "PM Painter Services",
+    "companyDescription": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "address": "पिंपलगांव बसवंत, नासिक, महाराष्ट्र - 422209",
+    "phone": "+91 7823862225",
+    "email": "jkpaintersservices@gmail.com",
+    "ourService": "हमारी सेवा",
+    "latestPost": "नवीनतम पोस्ट",
+    "otherLinks": "अन्य लिंक",
+    "callNow": "अभी कॉल करें",
+    "copyright": "कॉपीराइट © 2024 PM Painter Services, पूजा मंडाले द्वारा डिज़ाइन और विकसित",
+    "copyright_base": "कॉपीराइट © 2024 PM Painter Services. सर्वाधिकार सुरक्षित।",
+    "developed_label": "द्वारा डिज़ाइन और विकसित:"
+  },
+
+  "howWeWork": {
+    "title": "हम कैसे काम करते हैं",
+    "description": "हम पेंटिंग को तनाव-मुक्त बनाने के लिए एक स्पष्ट चरण-दर-चरण प्रक्रिया का पालन करते हैं। परामर्श से लेकर अंतिम टच-अप तक, हम सुनिश्चित करते हैं कि हर विवरण सावधानी से संभाला जाए।",
+    "exploreButton": "अभी जानें",
+    "steps": [
+      {
+        "title": "60 सेकंड में बुक करें",
+        "description": "हमारी तेज़ और आसान बुकिंग प्रणाली से समय बचाएं—लंबे फॉर्म या इंतज़ार की ज़रूरत नहीं। सिर्फ एक मिनट में आप अपनी पेंटिंग सेवा शेड्यूल कर सकते हैं।"
+      },
+      {
+        "title": "5 स्टार क्लीनर पाएं",
+        "description": "बेहतरीन परिणामों के लिए उच्च रेटिंग वाले विश्वसनीय पेशेवरों को हायर करें। हमारे 5-स्टार क्लीनर हर बार आपकी जगह को चमकदार और ताज़ा बना देंगे।"
+      },
+      {
+        "title": "ऑनलाइन प्रबंधित करें",
+        "description": "कहीं से भी अपनी पेंटिंग परियोजनाओं को आसानी से शेड्यूल, ट्रैक और प्रबंधित करें। सुविधा के लिए डिज़ाइन किए गए निर्बाध ऑनलाइन टूल्स से संगठित रहें।"
+      },
+      {
+        "title": "प्रीमियम सेवा का आनंद लें",
+        "description": "बेजोड़ ध्यान के साथ उच्च-गुणवत्ता वाली पेंटिंग का अनुभव करें। हमारी प्रीमियम सेवा लंबे समय तक चलने वाले परिणाम और पूरी संतुष्टि सुनिश्चित करती है।"
+      },
+      {
+        "title": "समय बचाएं",
+        "description": "हमारे पेशेवर पेंटर्स सब कुछ कुशलता से संभालते हैं। हम गुणवत्ता से समझौता किए बिना तेज़ी से काम करते हैं, जिससे आपका कीमती समय बचता है।"
+      },
+      {
+        "title": "विश्वसनीय पेशेवर",
+        "description": "हमारे कुशल पेंटर्स पूरी तरह से प्रशिक्षित और अनुभवी हैं। आप हम पर उच्चतम मानकों के साथ विश्वसनीय सेवा देने का भरोसा कर सकते हैं।"
+      }
+    ]
+  },
+
+  "faqTitle": "अक्सर पूछे जाने वाले प्रश्न",
+  "services2Title": "सेवाएं",
+  "breadcrumb": {
+    "home": "होम",
+    "services": "सेवाएं",
+    "faqs": "सामान्य प्रश्न"
+  },
+  "faqs": [
+    {
+      "question": "आप कौन सी सेवाएँ प्रदान करते हैं?",
+      "answer": "हम इंटीरियर पेंटिंग, एक्सटीरियर पेंटिंग, वुड पॉलिशिंग, लेमिनेशन, वॉल टेक्सचर, POP, डिजिटल पेंटिंग और वॉटरप्रूफिंग सहित कई प्रकार की पेंटिंग सेवाएँ प्रदान करते हैं।"
+    },
+    {
+      "question": "मैं एक कोटेशन (मूल्य अनुमान) कैसे प्राप्त करूँ?",
+      "answer": "आप हमारे संपर्क पृष्ठ पर पूछताछ फ़ॉर्म भरकर या हमें सीधे +91 9850653301 पर कॉल करके मुफ्त अनुमान प्राप्त कर सकते हैं।"
+    },
+    {
+      "question": "क्या आप अपने काम पर वारंटी प्रदान करते हैं?",
+      "answer": "हां, हम अपनी प्रीमियम पेंट सेवाओं पर वारंटी प्रदान करते हैं। अवधि चुने गए पेंट और फिनिश के प्रकार पर निर्भर करती है।"
+    },
+    {
+      "question": "एक सामान्य घर की पेंटिंग में कितना समय लगता है?",
+      "answer": "आमतौर पर, काम के दायरे (पुट्टी, प्राइमर, या कोट की संख्या) के आधार पर एक सामान्य 2BHK या 3BHK फ्लैट में लगभग 4 से 7 दिन लगते हैं।"
+    }
+  ],
+
+  "contact": {
+    "header": {
+      "title": "संपर्क करें"
+    },
+    "info": {
+      "title": "संपर्क में रहें",
+      "description": "हम आपसे सुनना पसंद करेंगे। हमें संदेश भेजें या सीधे कॉल करें।",
+      "address1_label": "मुख्य कार्यालय",
+      "address2_label": "शाखा कार्यालय",
+      "email_label": "ईमेल पता",
+      "phone_label": "फ़ोन नंबर"
+    },
+    "form": {
+      "firstName": "पहला नाम",
+      "lastName": "अंतिम नाम",
+      "email": "ईमेल पता",
+      "address": "पता",
+      "location": "शहर/स्थान",
+      "phone": "फ़ोन नंबर",
+      "message": "आपका संदेश",
+      "submit": "संदेश भेजें"
+    }
+  },
+
+  "blog": {
+    "header": {
+      "title": "हमारा ब्लॉग"
+    },
+    "posts": {
+      "common": {
+        "uncategorized": "अवर्गीकृत",
+        "by": "द्वारा",
+        "on": "पर",
+        "continueReading": "पढ़ना जारी रखें"
+      },
+      "post1": {
+        "title": "अपने इंटीरियर वॉल्स पेंटिंग के लिए टिप्स",
+        "excerpt": "इंटीरियर वॉल्स पेंट करते समय सही पेंट का चयन करना, पुट्टी और प्राइमर लगाना महत्वपूर्ण है। यहां एक पेशेवर फिनिश प्राप्त करने के लिए हमारे कुछ सर्वोत्तम सुझाव दिए गए हैं।"
+      },
+      "post2": {
+        "title": "पेंटिंग में बचने योग्य गलतियां",
+        "excerpt": "धूल या नमी वाली सतहों पर पेंटिंग करने से बचें। कम गुणवत्ता वाले पेंट का उपयोग न करें। अपनी पेंटिंग परियोजना के दौरान बचने योग्य सामान्य गलतियों के बारे में जानने के लिए इस पोस्ट को पढ़ें।"
+      },
+      "post3": {
+        "title": "पेंट रोलर नैप",
+        "excerpt": "सही रोलर नैप का चयन चिकनी और समान पेंटिंग सुनिश्चित करता है। PM Painter Services के विशेषज्ञ सर्वोत्तम उपकरण का उपयोग करते हैं।"
+      }
+    },
+    "sidebar": {
+      "search": {
+        "title": "खोजें",
+        "placeholder": "पोस्ट खोजें...",
+        "button": "जाएं"
+      },
+      "recentPosts": {
+        "title": "हाल की पोस्ट"
+      },
+      "recentComments": {
+        "title": "हाल की टिप्पणियाँ",
+        "none": "अभी तक कोई टिप्पणी नहीं।"
+      }
+    }
+  }
+}
