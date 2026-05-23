@@ -104,10 +104,10 @@ const EnquiryNow: React.FC = () => {
               </div>
               <div>
                 <p className="uppercase text-purple-600 font-bold text-sm mb-1">
-                  {t("enquiry.emailLabel")}
+                  {t("enquiry.emailLabel") || t("contact.emailLabel") || "Email"}
                 </p>
                 <p className="text-gray-800 break-all">
-                  jkpaintersservices@gmail.com
+                  {t("contact.emailValue") || "pmpaintersservices@gmail.com"}
                 </p>
               </div>
             </div>

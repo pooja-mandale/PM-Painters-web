@@ -106,7 +106,7 @@ const Contact: React.FC = () => {
                                 </div>
                                 <div>
                                     <h3 className="font-bold text-gray-900 text-lg mb-1">{t("contact.info.email_label")}</h3>
-                                    <p className="text-gray-600 text-sm break-all font-medium">jkpaintersservices@gmail.com</p>
+                                    <p className="text-gray-600 text-sm break-all font-medium">{t("contact.emailValue") || "pmpaintersservices@gmail.com"}</p>
                                 </div>
                             </div>
 

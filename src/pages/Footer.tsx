@@ -162,7 +162,7 @@ const Footer: FC = () => {
 
                 <div className="flex gap-4 text-black text-xl">
                     <a
-                        href="https://www.facebook.com/people/Jk-painters-services/100082887624934/" // replace with your page
+                        href="https://www.facebook.com/people/PM-Painters/100082887624934/" // replace with your page
                         target="_blank"
                         rel="noopener noreferrer"
                     >
@@ -176,7 +176,7 @@ const Footer: FC = () => {
                         <FaTwitter className="hover:text-purple-700 transition-colors duration-300 cursor-pointer" />
                     </a>
                     <a
-                        href="https://www.instagram.com/jk_peinters_service_kishor_jad/#"
+                        href="https://www.instagram.com/pm_painters/#"
                         target="_blank"
                         rel="noopener noreferrer"
                     >

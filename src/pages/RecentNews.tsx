@@ -20,15 +20,15 @@ const RecentNews = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [isHovered, setIsHovered] = useState(false);
 
-  // Generate newsData with JK Painters related content
+  // Generate newsData with PM Painters related content
   const newsData: NewsItem[] = Array.from({ length: 5 }).map((_, i) => ({
     id: i,
     title: t(`recentNews.items.${i}.title`, `Painting Project ${i + 1}`),
-    author: t("recentNews.author", "JK Painters Team"),
+    author: t("recentNews.author", "PM Painters Team"),
     date: t(`recentNews.items.${i}.date`, "2 days ago"),
     content: t(
       `recentNews.items.${i}.content`,
-      `Professional painting services and latest project updates from JK Painters.`
+      `Professional painting services and latest project updates from PM Painters.`
     ),
     fullContent: t(
       `recentNews.items.${i}.fullContent`,

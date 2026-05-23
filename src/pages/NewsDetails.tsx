@@ -120,7 +120,7 @@ const NewsDetail = () => {
                 <p className="text-blue-800 font-medium italic">
                   {t("newsDetail.quote")}
                 </p>
-                <p className="text-blue-600 text-sm mt-2">- JK Painters Team</p>
+                <p className="text-blue-600 text-sm mt-2">- PM Painters Team</p>
               </div>
             </div>
           </div>
