@@ -54,10 +54,10 @@ const services: Service[] = [
     <div className="flex flex-col min-h-screen">
       {/* Header Section */}
       <div className="bg-gradient-to-r from-purple-500 via-pink-500 to-yellow-400 py-12 text-center">
-        <h2 className="text-4xl font-bold text-white mb-2">
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-2">
           {t("services2Title")}
         </h2>
-        <p className="text-white text-lg">
+        <p className="text-white/90 text-sm md:text-base">
           {t("breadcrumb.home")} <span className="mx-1">➜</span>{" "}
           {t("breadcrumb.services")}
         </p>

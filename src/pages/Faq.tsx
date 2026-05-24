@@ -28,10 +28,10 @@ const Faq: React.FC = () => {
                 transition={{ duration: 0.6 }}
                 className="bg-gradient-to-r from-purple-600 via-purple-500 to-yellow-500 py-16 text-center text-white shadow-inner"
             >
-                <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-3 drop-shadow-md">
+                <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-white mb-2 drop-shadow-md">
                     {t("faqTitle")}
                 </h2>
-                <p className="text-white/90 text-lg font-medium">
+                <p className="text-white/90 text-sm md:text-base font-medium">
                     {t("breadcrumb.home")} ➜ {t("breadcrumb.faqs")}
                 </p>
             </motion.div>

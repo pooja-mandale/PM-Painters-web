@@ -64,10 +64,10 @@ const EnquiryNow: React.FC = () => {
           }}
         >
           <div className="px-6 sm:px-10 py-10 sm:py-12 pr-14 sm:pr-20">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
               {t("enquiry.easyFindUsTitle")}
             </h2>
-            <p className="text-gray-600 mb-10 leading-relaxed">
+            <p className="text-gray-600 mb-6 leading-relaxed text-sm">
               {t("enquiry.easyFindUsDescription")}
             </p>
 
@@ -123,7 +123,7 @@ const EnquiryNow: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="w-full max-w-[560px] lg:w-[45%] bg-white/10 backdrop-blur-lg rounded-xl shadow-lg p-8 sm:p-10 border border-white/20"
         >
-          <h3 className="text-white text-2xl sm:text-3xl font-bold mb-6">
+          <h3 className="text-white text-xl sm:text-2xl font-bold mb-4">
             {t("enquiry.enquiryNow")}
           </h3>
 

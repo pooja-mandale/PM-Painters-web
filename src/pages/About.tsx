@@ -18,17 +18,17 @@ const StatCard: React.FC<StatCardProps> = ({
 }) => {
   return (
     <div
-      className={`group bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 text-center 
+      className={`group bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-center 
         transition-all duration-300 transform hover:scale-105 
         hover:bg-white hover:text-blue-600 ${className}`}
     >
-      <div className="flex justify-center mb-4 text-white text-4xl transition-colors duration-300 group-hover:text-purple-600">
+      <div className="flex justify-center mb-3 text-white text-3xl transition-colors duration-300 group-hover:text-purple-600">
         {icon}
       </div>
-      <div className="text-5xl font-bold text-white mb-2 transition-colors duration-300 group-hover:text-purple-600">
+      <div className="text-4xl font-bold text-white mb-1 transition-colors duration-300 group-hover:text-purple-600">
         {number}
       </div>
-      <div className="text-white/90 text-lg font-medium transition-colors duration-300 group-hover:text-purple-600">
+      <div className="text-white/90 text-sm md:text-base font-medium transition-colors duration-300 group-hover:text-purple-600">
         {label}
       </div>
     </div>
@@ -98,17 +98,17 @@ const About: React.FC = () => {
             className="space-y-8"
           >
             <div>
-              <h1 className="text-5xl font-extrabold text-gray-900 mb-6 tracking-tight">
+              <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
                 {t("about.title")}
               </h1>
-              <p className="text-gray-600 text-lg leading-relaxed mb-8">
+              <p className="text-gray-600 text-base leading-relaxed mb-6">
                 {t("about.description")}
               </p>
             </div>
 
             {/* Blockquote */}
             <div className="border-l-4 border-purple-500 pl-6 py-4 bg-purple-50/30 rounded-r-lg shadow-sm">
-              <p className="text-gray-800 italic text-lg leading-relaxed font-medium">
+              <p className="text-gray-800 italic text-base leading-relaxed font-medium">
                 {t("about.quote")}
               </p>
             </div>

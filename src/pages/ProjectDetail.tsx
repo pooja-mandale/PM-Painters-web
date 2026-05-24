@@ -75,13 +75,13 @@ export default function ProjectDetail() {
             className="w-full h-96 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
-          <h1 className="absolute bottom-6 left-6 text-3xl md:text-4xl font-bold text-white drop-shadow-lg">
+          <h1 className="absolute bottom-6 left-6 text-2xl md:text-3xl font-bold text-white drop-shadow-lg">
             {t(`projects.items.${project.titleKey}`)}
           </h1>
         </div>
 
         <div className="p-8 md:p-10">
-          <p className="text-lg text-gray-700 leading-relaxed mb-6">
+          <p className="text-base text-gray-700 leading-relaxed mb-6">
             {t(`projects.descriptions.${project.descriptionKey}`)}
           </p>
 

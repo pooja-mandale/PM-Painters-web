@@ -44,8 +44,8 @@ const Blog: React.FC = () => {
                 transition={{ duration: 0.6 }}
                 className="bg-gradient-to-r from-purple-600 via-purple-500 to-yellow-500 py-16 text-center text-white shadow-inner"
             >
-                <h1 className="text-4xl md:text-5xl font-extrabold text-white drop-shadow-md">{t('blog.header.title')}</h1>
-                <p className="text-white/95 mt-3 text-lg font-medium">
+                <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-white drop-shadow-md">{t('blog.header.title')}</h1>
+                <p className="text-white/95 mt-2 text-sm md:text-base font-medium">
                     {t('nav.home')} <span className="mx-2">➜</span> {t('blog.header.title')}
                 </p>
             </motion.div>
@@ -74,7 +74,7 @@ const Blog: React.FC = () => {
                             <span className="inline-block bg-purple-600 text-white px-4 py-1.5 mt-6 rounded-full text-xs font-semibold uppercase tracking-wider">
                                 {t(post.categoryKey)}
                             </span>
-                            <h2 className="text-2xl font-bold text-gray-900 mt-4 leading-snug hover:text-purple-600 transition-colors duration-300">
+                            <h2 className="text-xl font-bold text-gray-900 mt-3 leading-snug hover:text-purple-600 transition-colors duration-300">
                                 {t(post.titleKey)}
                             </h2>
                             <p className="text-gray-500 text-sm mt-2 flex items-center gap-2">
@@ -83,7 +83,7 @@ const Blog: React.FC = () => {
                                 <span>{t('blog.posts.common.on')} {post.date}</span>
                             </p>
                             <hr className="my-6 border-gray-100" />
-                            <p className="text-gray-650 text-[15px] leading-relaxed mb-6">{t(post.excerptKey)}</p>
+                            <p className="text-gray-650 text-sm leading-relaxed mb-6">{t(post.excerptKey)}</p>
                             <motion.button 
                                 whileHover={{ scale: 1.03, boxShadow: "0px 6px 15px rgba(168, 85, 247, 0.25)" }}
                                 whileTap={{ scale: 0.98 }}

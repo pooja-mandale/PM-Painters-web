@@ -49,8 +49,8 @@ const Contact: React.FC = () => {
                 transition={{ duration: 0.6 }}
                 className="bg-gradient-to-r from-purple-600 via-purple-500 to-yellow-500 py-16 text-center text-white shadow-inner"
             >
-                <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight drop-shadow-md">{t('contact.header.title')}</h1>
-                <p className="mt-3 text-white/90 text-lg font-medium">
+                <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight drop-shadow-md">{t('contact.header.title')}</h1>
+                <p className="mt-2 text-white/90 text-sm md:text-base font-medium">
                     {t('nav.home')} <span className="mx-2">➜</span> {t('contact.header.title')}
                 </p>
             </motion.div>
@@ -65,10 +65,10 @@ const Contact: React.FC = () => {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className="p-6 md:p-10 bg-white rounded-3xl shadow-lg border border-gray-100"
                     >
-                        <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 tracking-tight leading-tight">
+                        <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight leading-tight">
                             {t("contact.info.title")}
                         </h2>
-                        <p className="text-gray-600 text-lg mb-12 leading-relaxed">
+                        <p className="text-gray-600 text-base mb-8 leading-relaxed">
                             {t("contact.info.description")}
                         </p>
 

@@ -70,11 +70,11 @@ const HowWeWork: React.FC = () => {
                     transition={{ duration: 0.8 }}
                     className="flex flex-col justify-center pl-0 lg:pl-6"
                 >
-                    <h2 className="text-white text-4xl lg:text-[52px] font-extrabold leading-tight">
+                    <h2 className="text-white text-3xl lg:text-[40px] font-extrabold leading-tight">
                         {t("howWeWork.title")}
                     </h2>
 
-                    <p className="mt-6 text-white/90 text-lg leading-8 max-w-[520px]">
+                    <p className="mt-4 text-white/90 text-base leading-relaxed max-w-[520px]">
                         {t("howWeWork.description")}
                     </p>
 

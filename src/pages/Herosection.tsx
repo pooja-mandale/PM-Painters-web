@@ -30,7 +30,7 @@ const HeroSection: React.FC = () => {
                     initial={{ opacity: 0, y: 15 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2, duration: 0.5 }}
-                    className="uppercase font-bold tracking-wider mb-2 text-sm md:text-base text-yellow-300"
+                    className="uppercase font-bold tracking-wider mb-2 text-xs md:text-sm text-yellow-300"
                 >
                     {t("hero.welcome")}
                 </motion.p>
@@ -38,7 +38,7 @@ const HeroSection: React.FC = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.3, duration: 0.6 }}
-                    className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 drop-shadow-md"
+                    className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-4 drop-shadow-md"
                 >
                     {t("hero.title")}
                 </motion.h1>
@@ -46,7 +46,7 @@ const HeroSection: React.FC = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.4, duration: 0.6 }}
-                    className="text-base md:text-lg leading-relaxed mb-8 text-white/95"
+                    className="text-sm md:text-base leading-relaxed mb-6 text-white/95"
                 >
                     {t("hero.description")}
                 </motion.p>
@@ -59,7 +59,7 @@ const HeroSection: React.FC = () => {
                     whileHover={{ scale: 1.05, boxShadow: "0px 10px 25px rgba(234, 179, 8, 0.4)" }}
                     whileTap={{ scale: 0.98 }}
                     onClick={handleClick}
-                    className="flex items-center gap-2 bg-yellow-400 text-purple-950 font-bold px-8 py-4 rounded-full shadow-lg hover:bg-yellow-300 transition duration-300 cursor-pointer"
+                    className="flex items-center gap-2 bg-yellow-400 text-purple-950 font-bold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-300 transition duration-300 cursor-pointer text-sm"
                 >
                     {t("hero.exploreButton")}
                     <ArrowRight className="w-5 h-5" />

@@ -63,10 +63,10 @@ const ReasonToChoose: React.FC = () => {
             viewport={{ once: true }}
           >
             <div>
-              <h1 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
                 {t("reasonToChoose.title")}
               </h1>
-              <p className="text-white/90 text-lg leading-relaxed mb-8">
+              <p className="text-white/90 text-base leading-relaxed mb-6">
                 {t("reasonToChoose.description")}
               </p>
             </div>

@@ -70,7 +70,7 @@ const NewsDetail = () => {
         {/* Article Content */}
         <article className="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
           {/* Title */}
-          <h1 className="text-2xl md:text-4xl font-bold text-gray-800 mb-6 leading-snug">
+          <h1 className="text-xl md:text-3xl font-bold text-gray-800 mb-4 leading-snug">
             {newsItem.title}
           </h1>
 
@@ -91,8 +91,8 @@ const NewsDetail = () => {
           </div>
 
           {/* Content */}
-          <div className="prose prose-lg max-w-none">
-            <p className="text-gray-700 leading-relaxed mb-6 text-lg">
+          <div className="prose max-w-none">
+            <p className="text-gray-700 leading-relaxed mb-4 text-base">
               {newsItem.content}
             </p>
 

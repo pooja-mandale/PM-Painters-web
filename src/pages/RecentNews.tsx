@@ -117,11 +117,11 @@ const RecentNews = () => {
         transition={{ duration: 0.6 }}
         className="text-center mb-12"
       >
-        <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-3">
           {t("recentNews.title", "Latest Projects & News")}
         </h2>
         <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-yellow-500 mx-auto mb-6"></div>
-        <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-base text-gray-600 max-w-xl mx-auto leading-relaxed">
           {t("recentNews.description1", "Stay updated with our latest painting projects and industry insights.")}
           <br />
           {t("recentNews.description2", "Professional painting services that transform your spaces.")}

@@ -53,13 +53,13 @@ export default function ProjectCards() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="text-center mb-16"
+        className="text-center mb-10"
       >
-        <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-gray-900 mb-3">
           {t("projects.title")}
         </h2>
         <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-yellow-500 mx-auto mb-6"></div>
-        <p className="text-gray-650 text-lg max-w-2xl mx-auto">
+        <p className="text-gray-650 text-base max-w-xl mx-auto">
           {t("projects.description")}
         </p>
       </motion.div>
